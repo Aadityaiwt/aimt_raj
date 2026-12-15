@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite Websites</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            text-align: center;
+            padding: 45px 30px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 25px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .container h1 {
+            color: white;
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .container p {
+            color: #cbd5e1;
+            margin-bottom: 30px;
+            font-size: 15px;
+        }
+
+        .website-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .website-list a {
+            text-decoration: none;
+            color: white;
+            padding: 17px;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 600;
+            background: rgba(255,255,255,0.10);
+            border: 1px solid rgba(255,255,255,0.15);
+            transition: all 0.3s ease;
+        }
+
+        .website-list a:hover {
+            background: #ffffff;
+            color: #243b55;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            color: #94a3b8;
+            margin-top: 30px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 35px 20px;
+            }
+
+            .container h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Favourite Websites</h1>
+        <p>Explore my favourite websites in one place.</p>
+
+        <div class="website-list">
+
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+                ▶ YouTube
+            </a>
+
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+                f Facebook
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                ◎ Instagram
+            </a>
+
+            <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+                🔍 Google
+            </a>
+
+            <a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">
+                ✨ ChatGPT
+            </a>
+
+        </div>
+
+        <footer>
+            © 2026 My Favourite Websites | All Rights Reserved
+        </footer>
+
+    </div>
+
+</body>
+</html>
